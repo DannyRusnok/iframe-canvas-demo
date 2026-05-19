@@ -52,10 +52,29 @@
   footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 48px; line-height: 1.6; }
   footer a { color: var(--teal); text-decoration: none; }
   footer a:hover { text-decoration: underline; }
+  .topbar { position: sticky; top: 0; z-index: 10; background: rgba(15, 23, 42, .85); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); margin: -48px -24px 32px; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .topbar .brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 600; font-size: 14px; }
+  .topbar .brand .dot { width: 10px; height: 10px; background: var(--teal); border-radius: 2px; }
+  .topbar nav { display: flex; gap: 18px; align-items: center; }
+  .topbar nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; transition: color .15s; }
+  .topbar nav a:hover { color: var(--teal); }
+  .topbar nav a.cta { background: var(--orange); color: var(--bg); padding: 6px 14px; border-radius: 999px; font-weight: 600; }
+  .topbar nav a.cta:hover { color: var(--bg); filter: brightness(1.08); }
 </style>
 </head>
 <body>
 <div class="wrap">
+
+  <div class="topbar">
+    <a class="brand" href="https://digitalcraftworkshop.com" target="_blank" rel="noopener">
+      <span class="dot"></span> Digital Craft Workshop
+    </a>
+    <nav>
+      <a href="https://digitalcraftworkshop.com" target="_blank" rel="noopener">Workshop</a>
+      <a href="https://danielrusnok.medium.com" target="_blank" rel="noopener">Articles</a>
+      <a class="cta" href="https://danielrusnok.substack.com" target="_blank" rel="noopener">Subscribe on Substack</a>
+    </nav>
+  </div>
 
   <header>
     <h1>Same iframe, two outcomes — <span>color-scheme</span> mismatch demo</h1>
